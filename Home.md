@@ -15,12 +15,12 @@ CONTENT
 한국   E-mail: daisy4784@naver.com<br>
 
 ## Main Goal
-1.Socket communication
- -Mafia Games
-2.Using the database
--Mystery through items
-3.Various communication functions
--Chatting function
--Voting function
--Ranking system
--Show all.
+1. **Socket communication**
+ - Mafia Games
+2. **Using the database**
+ - Mystery through items
+3. **Various communication functions**
+ - Chatting function
+ - Voting function
+ - Ranking system
+ - Show all.
