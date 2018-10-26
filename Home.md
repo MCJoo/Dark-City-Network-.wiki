@@ -54,4 +54,30 @@ CONTENT
 2. Communication between mafia becomes easier by using Network technology
 3. Players can feel the achievement through the ranking system
 
-##Required technology for implementation
+## Required technology for implementation
+we use Database for ranking system , eclipse for developing tool so we connect database with server and use thread and socket programing technic for multy access
+
+## Rolesof each memeber
+강현태<br>
+- Database data collectiong and making query
+- Develop waiting room(GUL)
+- System design
+
+<br>
+박수민<br>
+- Build database for this program
+- Main design(BGM, Image)
+
+<br>
+주형진<br>
+- Server design
+- Making rule algorithm
+- Develop chatting room(GUI)
+
+<br>
+한국<br>
+- Server design
+- Making rule algorithm
+- Develop game room(GUI)
+
+## TimeLine
