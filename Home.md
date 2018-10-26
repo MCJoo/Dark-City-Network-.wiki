@@ -66,6 +66,7 @@ we use Database for ranking system , eclipse for developing tool so we connect d
 <br>
 
 박수민<br>
+- Github management(wiki page)
 - Build database for this program
 - Main design(BGM, Image)
 
@@ -84,3 +85,9 @@ we use Database for ranking system , eclipse for developing tool so we connect d
 - Develop game room(GUI)
 
 ## TimeLine
+10/17: Proposal Presentation<br>
+10/18 ~ 10/26: Proposal meeting with TA<br>
+10/27 ~ 11/1: System modeling<br>
+11/2 ~ 11/30: service design and development<br>
+12/1 ~ 12/10: Unit testing and management<br>
+12/11 ~ 12/12: Final Presentation
