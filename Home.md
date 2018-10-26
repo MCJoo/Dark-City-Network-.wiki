@@ -1,6 +1,6 @@
 # Welcome to the Dark-City-Network- wiki!
 
-## CONTENT
+CONTENT
 * Member Information
 * Main Goal
 * Contents
