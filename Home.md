@@ -48,7 +48,7 @@ CONTENT
 1. Communication between mafia is difficult
 2. A person who is good at poker face has an advantage
 <br><br>
-**Improvement** <br>
+**Improvement** <br><br>
 1. Clues give people fun to deduce
 2. Communication between mafia becomes easier by using Network technology
 3. Players can feel the achievement through the ranking system
