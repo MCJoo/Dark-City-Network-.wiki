@@ -24,3 +24,11 @@ CONTENT
  - Voting function
  - Ranking system
  - Show all.
+
+##Contents
+**Clue**<br>
+1. There are 8 types of belongings
+2. Every people must have 5 belongings can be overlap
+3. If the mafia kills a citizem, he drops one of his belongings
+4. Every people can see the belongings that they have, but it is impossible to check what they drops.
+5. it could be clud to find mafia
