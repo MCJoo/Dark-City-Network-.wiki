@@ -64,17 +64,20 @@ we use Database for ranking system , eclipse for developing tool so we connect d
 - System design
 
 <br>
+
 박수민<br>
 - Build database for this program
 - Main design(BGM, Image)
 
 <br>
+
 주형진<br>
 - Server design
 - Making rule algorithm
 - Develop chatting room(GUI)
 
 <br>
+
 한국<br>
 - Server design
 - Making rule algorithm
