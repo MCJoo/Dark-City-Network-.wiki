@@ -32,14 +32,14 @@ CONTENT
 3. If the mafia kills a citizem, he drops one of his belongings
 4. Every people can see the belongings that they have, but it is impossible to check what they drops.
 5. it could be clud to find mafia
-.
+
 <br><br>
-**Chatting**
+**Chatting**<br>
 1. All chating room
 2. Whisper function
-.
+
 <br><br>
-**Ranking**
+**Ranking**<br>
 - The winners of the game get the victory points, and the victory points out the ranking
 
 
